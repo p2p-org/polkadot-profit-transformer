@@ -7,8 +7,8 @@ on:
 
 jobs:
   sast:
-    uses: p2p-org/security-workflows/.github/workflows/sast.yaml@cd0e44fdbe2be93f46f368713f298774ac580a2f # main
+    uses: p2p-org/security-workflows/.github/workflows/sast.yaml@c626e7b51c44fd6954ff8bd463de73bd5c9785ae # main
     secrets: inherit
   sca:
-    uses: p2p-org/security-workflows/.github/workflows/sca.yaml@cd0e44fdbe2be93f46f368713f298774ac580a2f # main
+    uses: p2p-org/security-workflows/.github/workflows/sca.yaml@c626e7b51c44fd6954ff8bd463de73bd5c9785ae # main
     secrets: inherit
